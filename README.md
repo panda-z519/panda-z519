@@ -23,17 +23,17 @@
 
 ### 🌐 Live Web Apps
 
-| Site | What it does | Stack |
-| :-- | :-- | :-- |
-| [**AI Subscription Global Pricing**](https://price.aigo.lat) [![Live](https://img.shields.io/badge/price.aigo.lat-Live-0D7A4E?style=flat-square)](https://price.aigo.lat) | Live pricing tracker for ChatGPT, Claude, Gemini & Grok across 175 regions (synced every 4h), with currency conversion, US benchmark spread, and embeddable dynamic SVG cards | ![Vue](https://img.shields.io/badge/-Vue_3-4FC08D?logo=vuedotjs&logoColor=white&style=flat-square) ![Cloudflare](https://img.shields.io/badge/-Cloudflare_Workers-F38020?logo=cloudflare&logoColor=white&style=flat-square) |
-| [**AIGO IP Workbench**](https://ip.aigo.lat) [![Live](https://img.shields.io/badge/ip.aigo.lat-Live-2F81F7?style=flat-square)](https://ip.aigo.lat) | Global edge IP purity, ASN / geolocation, IPv4 & IPv6 dual-stack, and streaming / AI unlock diagnostics workbench | ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?logo=typescript&logoColor=white&style=flat-square) ![Go](https://img.shields.io/badge/-Go-00ADD8?logo=go&logoColor=white&style=flat-square) ![Cloudflare](https://img.shields.io/badge/-Cloudflare_Workers-F38020?logo=cloudflare&logoColor=white&style=flat-square) |
+| Site | What it does |
+| :-- | :-- |
+| [**AI Subscription Global Pricing**](https://price.aigo.lat) [![Live](https://img.shields.io/badge/price.aigo.lat-Live-0D7A4E?style=flat-square)](https://price.aigo.lat) | Live pricing tracker for ChatGPT, Claude, Gemini & Grok across 175 regions (synced every 4h), with currency conversion, US benchmark spread, and embeddable dynamic SVG cards |
+| [**AIGO IP Workbench**](https://ip.aigo.lat) [![Live](https://img.shields.io/badge/ip.aigo.lat-Live-2F81F7?style=flat-square)](https://ip.aigo.lat) | Global edge IP purity, ASN / geolocation, IPv4 & IPv6 dual-stack, and streaming / AI unlock diagnostics workbench |
 
 <p align="center">
   <a href="https://price.aigo.lat" target="_blank">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://price.aigo.lat/v1/card.svg?mode=overview&currency=USD&theme=radar&w=640&lang=en">
-      <source media="(prefers-color-scheme: light)" srcset="https://price.aigo.lat/v1/card.svg?mode=overview&currency=USD&theme=light&w=640&lang=en">
-      <img alt="AI Subscription Global Live Pricing" src="https://price.aigo.lat/v1/card.svg?mode=overview&currency=USD&theme=light&w=640&lang=en">
+      <source media="(prefers-color-scheme: dark)" srcset="https://price.aigo.lat/v1/card.svg?mode=overview&tier=top&currency=USD&theme=radar&w=640&lang=en">
+      <source media="(prefers-color-scheme: light)" srcset="https://price.aigo.lat/v1/card.svg?mode=overview&tier=top&currency=USD&theme=light&w=640&lang=en">
+      <img alt="AI Subscription Flagship Tiers Live Pricing" src="https://price.aigo.lat/v1/card.svg?mode=overview&tier=top&currency=USD&theme=light&w=640&lang=en">
     </picture>
   </a>
 </p>
