@@ -28,16 +28,6 @@
 | [**AI 订阅全球比价**](https://price.aigo.lat) [![在线访问](https://img.shields.io/badge/price.aigo.lat-%E5%9C%A8%E7%BA%BF-0D7A4E?style=flat-square)](https://price.aigo.lat) | 覆盖全球 175 地区 ChatGPT、Claude、Gemini、Grok 全量订阅与额度包实时比价（每 4 小时自动同步），支持美区偏差、年省额对比与动态 SVG 卡片嵌入 |
 | [**AIGO IP 体检工作台**](https://ip.aigo.lat) [![在线访问](https://img.shields.io/badge/ip.aigo.lat-%E5%9C%A8%E7%BA%BF-2F81F7?style=flat-square)](https://ip.aigo.lat) | 全球边缘节点 IP 纯净度、ASN / 地理位置、IPv4 & IPv6 双栈及流媒体与 AI 防风控解锁诊断工作台 |
 
-<p align="center">
-  <a href="https://price.aigo.lat" target="_blank">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://price.aigo.lat/v1/card.svg?mode=overview&tier=top&currency=CNY&theme=radar&w=640&lang=zh">
-      <source media="(prefers-color-scheme: light)" srcset="https://price.aigo.lat/v1/card.svg?mode=overview&tier=top&currency=CNY&theme=light&w=640&lang=zh">
-      <img alt="AI 订阅旗舰最高档实时比价速览" src="https://price.aigo.lat/v1/card.svg?mode=overview&tier=top&currency=CNY&theme=light&w=640&lang=zh">
-    </picture>
-  </a>
-</p>
-
 ### 🤖 AI 自动化作品
 
 为小团队搭建 AI 自动化和 Claude Code 工作流：把表单、邮箱、表格和聊天工具连起来，让重复的工作自动完成。
